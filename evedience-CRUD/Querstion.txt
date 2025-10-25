@@ -1,0 +1,31 @@
+Evidence for Yii:
+1. Install and configure yii in your apache server.
+2. Create a web application using yiic named “yiicrud” in your preferred location in the server.
+3. Create a database and inside that database create a table named ‘message’ for CRUD
+application in yiiapp. The table should contain the following fields.
+Id int primary key auto increment
+Emailto varchar 40
+Emailfrom varchar 40
+Emailsub varchar 80
+Emailbody text
+4. Configure gii in application configuration and create a model using model generator for the
+table.
+5. Create CRUD application using CRUD generator in gii.
+6. Add the controller to the menu, Run and the application and show CRUD operations.
+
+composer require laravel/breeze --dev
+php artisan breeze:install
+npm install
+npm run build
+php artisan migrate
+
+php artisan storage:link
+
+
+
+article:
+title
+details
+image
+status
+tags
